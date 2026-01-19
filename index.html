@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reddit Clone</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <div class="nav-left">
+      <i class="fa-brands fa-reddit logo"></i>
+      <input type="text" placeholder="Search Reddit">
+    </div>
+    <div class="nav-right">
+      <i class="fa-regular fa-bell"></i>
+      <i class="fa-solid fa-plus"></i>
+      <span>User</span>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="left-sidebar">
+    <ul>
+      <li class="active"><i class="fa-solid fa-house"></i> Home</li>
+      <li><i class="fa-solid fa-fire"></i> Popular</li>
+      <li><i class="fa-solid fa-globe"></i> All</li>
+    </ul>
+
+    <h4>TOPICS</h4>
+    <ul>
+      <li><i class="fa-solid fa-gamepad"></i> Gaming</li>
+      <li><i class="fa-solid fa-tv"></i> Television</li>
+      <li><i class="fa-solid fa-briefcase"></i> Business</li>
+      <li><i class="fa-solid fa-music"></i> Music</li>
+    </ul>
+  </aside>
+
+  <main class="posts">
+
+    <div class="post">
+      <div class="vote">
+        <i class="fa-solid fa-arrow-up"></i>
+        <span>12.5k</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </div>
+
+      <div class="post-body">
+        <div class="post-meta">r/technology • Posted by u/techxplorer</div>
+        <h3>New breakthrough in quantum computing announced by major tech company</h3>
+        <div class="image">
+          <img src="./images/computing.png" alt="">
+        </div>
+        <div class="actions">
+          <span><i class="fa-regular fa-comment"></i> 340</span>
+          <span>Share</span>
+          <span>Save</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="post">
+      <div class="vote">
+        <i class="fa-solid fa-arrow-up"></i>
+        <span>45.2k</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </div>
+      <div class="post-body">
+        <h3>The most beautiful sunset I've ever captured</h3>
+        <div class="image">
+          <img src="./images/sunset.png" alt="">
+        </div>
+      </div>
+    </div>
+
+    <div class="post">
+      <div class="vote">
+        <i class="fa-solid fa-arrow-up"></i>
+        <span>9.1k</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </div>
+      <div class="post-body">
+        <h3>Why old computers still matter</h3>
+        <div class="image">
+          <img src="./images/oldcomputer.png" alt="">
+        </div>
+      </div>
+    </div>
+
+    <div class="post">
+      <div class="vote">
+        <i class="fa-solid fa-arrow-up"></i>
+        <span>6.7k</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </div>
+      <div class="post-body">
+        <h3>Frontend roadmap 2026</h3>
+        <div class="image">
+          <img src="./images/frontroadmap.png" alt="">
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <aside class="right-sidebar">
+    <div class="card">
+      <h3>Home</h3>
+      <p>Your personal Reddit frontpage.</p>
+      <button class="btn primary">Create Post</button>
+      <button class="btn outline">Create Community</button>
+    </div>
+
+    <div class="card">
+      <h3>Today's Top Growing Communities</h3>
+      <ul class="communities">
+        <li><span>r/programming</span><button>Join</button></li>
+        <li><span>r/AskReddit</span><button>Join</button></li>
+        <li><span>r/worldnews</span><button>Join</button></li>
+        <li><span>r/gaming</span><button>Join</button></li>
+        <li><span>r/movies</span><button>Join</button></li>
+      </ul>
+    </div>
+
+    <div class="card premium">
+      <h3>Reddit Premium</h3>
+      <p>Enjoy ad-free experience.</p>
+      <button class="btn primary">Try Now</button>
+    </div>
+  </aside>
+
+</div>
+</body>
+</html>
